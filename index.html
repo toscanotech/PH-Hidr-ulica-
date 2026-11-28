@@ -35,6 +35,15 @@
 .site-header.scrolled .links{top:68px!important;right:16px!important}
 .site-header .hamb{min-width:51px;min-height:51px}
 }
+/* Corrige o deslocamento do dropdown no navegador interno do Instagram */
+.site-header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.site-header:not(.scrolled) .nav{position:relative!important}
+.site-header:not(.scrolled) .links{position:absolute!important;top:calc(100% + 5px)!important;right:0!important;left:auto!important;max-height:calc(100dvh - 145px)!important}
+.site-header.scrolled .links{position:fixed!important;top:73px!important;right:20px!important;left:auto!important}
+@media(max-width:700px){
+.site-header:not(.scrolled) .links{top:calc(100% + 5px)!important;right:0!important;max-height:calc(100dvh - 125px)!important}
+.site-header.scrolled .links{top:69px!important;right:16px!important}
+}
 </style></head><body>
 <div class="topbar" id="topbar"><span>📍 <b>Itatiba – SP</b></span><span class="hide-mobile">Hidráulica residencial, predial e industrial</span><span>☎ (11) 96488-9920</span></div>
 <header class="site-header" id="header"><nav class="nav container" aria-label="Menu principal"><a class="logo" href="#inicio"><img src="favicon.svg" alt="PH Hidráulica"><span class="brand">PH PAULO HIDRÁULICA<small>HIDRÁULICA & AQUECIMENTO</small></span></a><div class="links" id="links"><a href="#servicos">Serviços</a><a href="#sobre">Sobre nós</a><a href="#diferenciais">Diferenciais</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></div><a class="btn btn-primary" href="#contato">Solicitar orçamento ↗</a><button class="hamb" id="hamb" aria-label="Abrir menu" aria-expanded="false">☰</button></nav></header>
